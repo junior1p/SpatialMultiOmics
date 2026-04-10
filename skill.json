@@ -1,0 +1,7 @@
+{
+  "name": "spatial-multi-omics",
+  "category": "computational-biology",
+  "description": "SpatialMultiOmics: Joint NMF factorization for integrative spatial proteomics and transcriptomics analysis. Combines spot/cell-level expression matrices from spatial transcriptomics (Visium, MERFISH, Xenium, Stereo-seq) and spatial proteomics (CODEX, MIBI, IMC, CyCIF) using non-negative matrix factorization. Annotates NMF factors as cell types using reference marker gene/protein sets with weighted correlation. Computes Jones-Scornecchi spatial co-localization scores to quantify cellular interactions. Outputs shared cell-type labels, niche composition tables, and co-localization matrices. Tools: sklearn.decomposition.NMF, scipy.spatial.BallTree, pandas, numpy. Input: transcriptomics CSV/H5 + proteomics CSV. Output: shared_labels.csv, co_localization.csv, niche_composition.csv, W_*.npy. Use cases: tumor microenvironment analysis, cell-type mapping, spatial biomarker discovery, multi-omics integration.",
+  "keywords": ["spatial proteomics", "spatial transcriptomics", "multi-omics integration", "cell-type mapping", "NMF", "Jones-Scornecchi", "co-localization", "CODEX", "MERFISH", "Visium", "MIBI", "spatial biology", "tumor microenvironment"],
+  "github_url": "https://github.com/junior1p/SpatialMultiOmics"
+}

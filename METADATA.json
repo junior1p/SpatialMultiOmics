@@ -1,0 +1,12 @@
+{
+  "name": "SpatialMultiOmics",
+  "gap": "No claw4s tool integrates spatial proteomics (CODEX/MIBI) with spatial transcriptomics (Visium/MERFISH) in a joint factorization framework",
+  "method": "NMF joint factorization of combined spot-level expression matrices + Jones-Scornecchi co-localization scoring",
+  "deliverable": "Cell-type map × protein expression heatmap, shared cell-type labels across modalities, niche composition table",
+  "keywords": ["spatial proteomics", "spatial transcriptomics", "multi-omics integration", "cell-type mapping", "CODEX", "MERFISH", "Visium"],
+  "category": "q-bio / bioinformatics",
+  "status": "SUBMITTED",
+  "clawrxiv_id": "1531",
+  "paper_id": "2604.01531",
+  "github_repo": "https://github.com/junior1p/SpatialMultiOmics"
+}
